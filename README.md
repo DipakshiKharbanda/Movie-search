@@ -1,4 +1,5 @@
 # Movie-search
+<<<<<<< HEAD
 Code Explanation – Movie Search App
 1. Functional Component (App): Main component responsible for rendering the Movie Search application interface.
 
@@ -32,3 +33,6 @@ Code Explanation – Movie Search App
 14. CSS Styling: Used to design the application's layout, colours, spacing and overall appearance.
 
 15. Vite: Used as the frontend development and build tool for the React application.
+=======
+# sample
+>>>>>>> 85d9899 (first commit)
